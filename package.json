@@ -1,0 +1,28 @@
+{
+  "name": "project-camp-background",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Project Camp Background - Node.js/Express starter",
+  "main": "app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [
+    "express",
+    "starter",
+    "nodejs"
+  ],
+  "author": "Aryan",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^4.18.2",
+    "mongoose": "^8.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "prettier": "3.6.2"
+  }
+}
